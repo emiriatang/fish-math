@@ -1,0 +1,1178 @@
+[
+  {
+    "id": 1,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{x\\to\\infty}\\left(\\dfrac{3+x}{6+x}\\right)^{\\frac{x-1}{2}}$。",
+    "ans": "$e^{-\\frac{3}{2}}$"
+  },
+  {
+    "id": 2,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{x\\to\\infty}\\left(\\dfrac{2x+3}{2x+1}\\right)^{x+1}$。",
+    "ans": "$e$"
+  },
+  {
+    "id": 3,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求极限$\\lim\\limits_{x\\to 0}x\\left[\\dfrac{10}{x}\\right]$，其中$[\\cdot]$为取整符号。",
+    "ans": "$10$"
+  },
+  {
+    "id": 4,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求极限$\\lim\\limits_{n\\to\\infty}n^2\\left(\\arctan\\dfrac{2}{n}-\\arctan\\dfrac{2}{n+1}\\right)$。",
+    "ans": "$2$"
+  },
+  {
+    "id": 5,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{x\\to 1}\\dfrac{x^2-x+1}{(x-1)^2}$。",
+    "ans": "$\\infty$"
+  },
+  {
+    "id": 6,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求极限$\\lim\\limits_{x\\to 0}\\dfrac{\\arcsin x-\\arctan x}{\\sin x-\\tan x}$。",
+    "ans": "$-1$"
+  },
+  {
+    "id": 7,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{x\\to 0}\\dfrac{(e^{x^2}-1)(\\sqrt{1+x}-\\sqrt{1-x})}{[\\ln(1-x)+\\ln(1+x)]\\sin\\dfrac{x}{x+1}}$。",
+    "ans": "$1$"
+  },
+  {
+    "id": 8,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{x\\to+\\infty}(x+\\sqrt{1+x^2})^{\\frac{1}{x}}$。",
+    "ans": "$1$"
+  },
+  {
+    "id": 9,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{x\\to 0}\\left(\\dfrac{a^x+b^x+c^x}{3}\\right)^{\\frac{1}{x}}(a>0,b>0,c>0)$。",
+    "ans": "$\\sqrt[3]{abc}$"
+  },
+  {
+    "id": 10,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{n\\to\\infty}n\\left[\\left(1+\\dfrac{1}{n}\\right)^{\\frac{n}{2}}-\\sqrt{e}\\right]$。",
+    "ans": "$-\\frac{\\sqrt{e}}{4}$"
+  },
+  {
+    "id": 11,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求极限$\\lim\\limits_{x\\to 0}\\left(\\dfrac{1}{\\sin^2x}-\\dfrac{\\cos^2x}{x^2}\\right)$。",
+    "ans": "$\\frac{4}{3}$"
+  },
+  {
+    "id": 12,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{x\\to 4}\\dfrac{x^2-6x+8}{x^5-5x+4}$。",
+    "ans": "$\\frac{2}{3}$"
+  },
+  {
+    "id": 13,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{x\\to-\\infty}\\left[\\sqrt{4x^2+x}\\ln\\left(2+\\dfrac{1}{x}\\right)+2\\ln 2x\\right]$。",
+    "ans": "$-\\frac{\\ln 2}{4}-1$"
+  },
+  {
+    "id": 14,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求极限$\\lim\\limits_{x\\to-\\infty}x(\\sqrt{x^2+100}+x)$。",
+    "ans": "$-50$"
+  },
+  {
+    "id": 15,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{x\\to 0}\\dfrac{\\sqrt{1+\\tan x}-\\sqrt{1+\\sin x}}{x\\sqrt{1+\\sin^2x}-x}$。",
+    "ans": "$\\frac{1}{2}$"
+  },
+  {
+    "id": 16,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求极限$\\lim\\limits_{n\\to\\infty}\\sin^2(\\pi\\sqrt{n^2+n})$。",
+    "ans": "$1$"
+  },
+  {
+    "id": 17,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求极限$\\lim\\limits_{x\\to 1^-}\\ln x\\ln(1-x)$。",
+    "ans": "$0$"
+  },
+  {
+    "id": 18,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求极限$\\lim\\limits_{x\\to 0}\\dfrac{e^{-\\frac{1}{x^2}}}{x^{100}}$。",
+    "ans": "$0$"
+  },
+  {
+    "id": 19,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求极限$\\lim\\limits_{x\\to+\\infty}[x^2(e^{\\frac{1}{x}}-1)-x]$。",
+    "ans": "$\\frac{1}{2}$"
+  },
+  {
+    "id": 20,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{n\\to\\infty}\\dfrac{(n+1)(n+2)(n+3)\\cdots(n+6)}{6n^6}$。",
+    "ans": "$\\frac{1}{6}$"
+  },
+  {
+    "id": 21,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求极限$\\lim\\limits_{x\\to 0}\\left(\\dfrac{e^x+e^{2x}+\\cdots+e^{nx}}{n}\\right)^{\\frac{e}{x}}$。（$n\\in N^+$）",
+    "ans": "$e^{\\frac{e(1+n)}{2}}$"
+  },
+  {
+    "id": 22,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{x\\to 0}\\dfrac{1-\\cos x\\sqrt{\\cos 2x}\\sqrt[3]{\\cos 3x}}{\\ln\\cos x}$。",
+    "ans": "$-6$"
+  },
+  {
+    "id": 23,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "已知$\\lim\\limits_{x\\to 0}\\dfrac{\\ln(1-x)+xf(x)}{x^2}=0$，求$\\lim\\limits_{x\\to 0}\\dfrac{f(x)-1}{x}$。",
+    "ans": "$\\frac{1}{2}$"
+  },
+  {
+    "id": 24,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "已知$\\lim\\limits_{n\\to\\infty}(a_n+b_n)=1$，$\\lim\\limits_{n\\to\\infty}(a_n-b_n)=3$，求出$\\{a_n\\}$，$\\{b_n\\}$的极限值。",
+    "ans": "$\\lim\\limits_{n\\to\\infty}a_n=2,\\ \\lim\\limits_{n\\to\\infty}b_n=-1$"
+  },
+  {
+    "id": 25,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "如果$\\lim\\limits_{x\\to 0}\\dfrac{x-\\sin x+f(x)}{x^4}$存在，则$\\lim\\limits_{x\\to 0}\\dfrac{x^3}{f(x)}$为常数多少？",
+    "ans": "$-6$"
+  },
+  {
+    "id": 26,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "如果$\\lim\\limits_{x\\to 0}\\dfrac{x-\\sin x+f(x)}{x^4}$存在，则$\\lim\\limits_{x\\to 0}\\dfrac{x^3}{f(x)}$为常数多少？",
+    "ans": "$-6$"
+  },
+  {
+    "id": 27,
+    "c": "高数-极限",
+    "t": "填空题",
+    "q": "设$\\lim\\limits_{x\\to 0}\\dfrac{\\ln(1+x)-(ax+bx^2)}{x^2}=2$，求常数a，b。",
+    "ans": "$a=1,\\ b=-\\frac{5}{2}$"
+  },
+  {
+    "id": 28,
+    "c": "高数-极限",
+    "t": "填空题",
+    "q": "当$n\\to\\infty$时，$e-\\left(1+\\dfrac{1}{n}\\right)^n$与$An^{-p}$为等价无穷小，求$A$与$p$。",
+    "ans": "$A=\\frac{e}{2},\\ p=1$"
+  },
+  {
+    "id": 29,
+    "c": "高数-极限",
+    "t": "填空题",
+    "q": "确定常数$a$和$b$，使得$f(x)=x-(a+b\\cos x)\\sin x$当$x\\to 0$时关于$x$的5阶等价无穷小。",
+    "ans": "$a=\\frac{4}{3},\\ b=-\\frac{1}{3}$"
+  },
+  {
+    "id": 30,
+    "c": "高数-极限",
+    "t": "填空题",
+    "q": "设函数$f(x)=\\left\\{\\begin{array}{lcl}\n    \\dfrac{\\sin x(b\\cos x-1)}{e^x+a}, & & x>0 \\\\\n    \\dfrac{\\sin x}{\\ln(1+3x)}, & & x<0\n\\end{array}\n\\right.$在$x=0$处极限存在，则$a$，$b$分别为。",
+    "ans": "$a=-1,\\ b=\\frac{4}{3}$"
+  },
+  {
+    "id": 31,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "设$a$为常数，$\\lim\\limits_{x\\to 0}\\left(\\dfrac{e^{\\frac{1}{x}}-\\pi}{e^{\\frac{2}{x}}+1}+a\\cdot\\arctan\\dfrac{1}{x}\\right)$存在，求出极限值。",
+    "ans": "$a=-1,\\ -\\frac{\\pi}{2}$"
+  },
+  {
+    "id": 32,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "讨论函数$f(x)=\\left\\{\\begin{array}{lcl}\n    \\left[\\dfrac{(1+x)^{\\frac{1}{x}}}{e}\\right]^{\\frac{1}{x}},& & x>0 \\\\\n    e^{-\\frac{1}{2}}, & & x\\leqslant 0\n\\end{array}\\right.$在$x=0$处的连续性。",
+    "ans": "连续"
+  },
+  {
+    "id": 33,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "函数在$f(x)$在$x=1$处连续，且$f(1)=1$，求$\\lim\\limits_{x\\to+\\infty}\\ln\\left[2+f\\left(x^{\\frac{1}{x}}\\right)\\right]$。",
+    "ans": "$\\ln 3$"
+  },
+  {
+    "id": 34,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "数列$\\{a_n\\}$满足$a_0=0,a_1=1,2a_{n+1}=a_n+a_{n-1},n=1,2,\\cdots$。计算$\\lim\\limits_{n\\to\\infty}a_n$。",
+    "ans": "$\\frac{2}{3}$"
+  },
+  {
+    "id": 35,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "$x_0=0$，$x_n=\\dfrac{1+2x_{n-1}}{1+x_{n-1}}(n\\in N*)$，求$\\lim\\limits_{n\\to\\infty}x_n$。",
+    "ans": "$\\frac{1+\\sqrt{5}}{2}$"
+  },
+  {
+    "id": 36,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求出数列$\\sqrt{2}$，$\\sqrt{2+\\sqrt{2}}$，$\\sqrt{2+\\sqrt{2+\\sqrt{2}}}$$\\cdots$的极限。",
+    "ans": "$2$"
+  },
+  {
+    "id": 37,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "已知数列$\\{a_n\\}$满足$a_1=a$（$a>0$），$a_{n+1}=\\dfrac{1}{2}\\left(a_n+\\dfrac{2}{a_n}\\right)$，证明极限$\\lim\\limits_{n\\to\\infty}a_n$存在，并求其值。",
+    "ans": "$\\sqrt{2}$"
+  },
+  {
+    "id": 38,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "设$x_1=\\sqrt{a}$（$a>0$），$x_{n+1}=\\sqrt{a+x_n}$，求极限。",
+    "ans": "$\\frac{1+\\sqrt{1+4a}}{2}$"
+  },
+  {
+    "id": 39,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "$x_1=a\\geqslant0$，$y_1=b\\geqslant0$，$a\\leqslant b$，$x_{n+1}=\\sqrt{x_ny_n}$，$y_{n+1}=\\dfrac{x_n+y_n}{2}$（$n=1,2,\\cdots$），证明$\\lim\\limits_{n\\to\\infty}x_n=\\lim\\limits_{n\\to\\infty}y_n$。",
+    "ans": "相等"
+  },
+  {
+    "id": 40,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "计算$\\lim\\limits_{n\\to\\infty}\\left(\\dfrac{n+1}{n^2+1}+\\cdots+\\dfrac{n+n}{n^2+n^2}\\right)$。",
+    "ans": "无解答"
+  },
+  {
+    "id": 41,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "设$f(x)=\\left\\{\\begin{array}{lcl} \\dfrac{\\ln(1+bx)}{x}, & & x\\neq 0 \\\\ -1, & & x=0 \\end{array} \\right.$，其中$b$为某常数，$f(x)$在定义域上处处可导，求$f'(x)$。",
+    "ans": "$f'(x)=\\left\\{\\begin{array}{lcl} \\dfrac{x-(x-1)\\ln(1-x)}{x^2(x-1)}, & & x<1,x\\neq 0 \\\\ -\\dfrac{1}{2}, & & x=0 \\end{array} \\right.$"
+  },
+  {
+    "id": 42,
+    "c": "高数-求导",
+    "t": "填空题",
+    "q": "设函数$f(x)$在$x=0$处连续，且$\\lim\\limits_{x\\to0}\\dfrac{f(x^2)}{x^2}=1$，则判断$f(0)$的值与$f'(0)$的导数存在性。",
+    "ans": "$f(0)=0$，$f'_+(0)=1$"
+  },
+  {
+    "id": 43,
+    "c": "高数-求导",
+    "t": "填空题",
+    "q": "设$f(x)=\\left\\{\\begin{array}{lcl} x^2, & & x\\leqslant 0 \\\\ x^\\alpha\\sin\\dfrac{1}{x}, & & x>0 \\end{array} \\right.$，若$f'(x)$连续，则$\\alpha$应该满足？",
+    "ans": "$\\alpha>2$"
+  },
+  {
+    "id": 44,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "求$f(x)=x^{\\sin x}(x>0)$的导数。",
+    "ans": "$y'=x^{\\sin x}\\left(\\cos\\ln x+\\dfrac{\\sin x}{x}\\right)$"
+  },
+  {
+    "id": 45,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "设$f(x)=\\left\\{\\begin{array}{lcl} \\arctan x, & & x\\leqslant 1 \\\\ \\dfrac{1}{2}(e^{x^2-1}-x)+\\dfrac{\\pi}{4}, & & x>1 \\end{array} \\right.$，求$f'(x)$。",
+    "ans": "$f'(x)=\\left\\{\\begin{array}{lcl} \\dfrac{1}{1+x^2}, & & x\\leqslant 1 \\\\ xe^{x^2-1}-\\dfrac{1}{2}, & & x>1 \\end{array} \\right.$"
+  },
+  {
+    "id": 46,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "设函数$f(x)=\\left\\{\\begin{array}{ll} \\ln\\sqrt{x}, & x\\geqslant1\\\\ 2x-1, &x<1 \\end{array}\\right.$，$y=f[f(x)]$。1）求$\\dfrac{\\textrm{d}y}{\\textrm{d}x}\\bigg\\vert_{x=e}$。2）判断$\\dfrac{\\textrm{d}y}{\\textrm{d}x}$在$x=e^2$是否存在，若存在则求。",
+    "ans": "$\\dfrac{1}{e}$；$x=e^2$处导数不存在"
+  },
+  {
+    "id": 47,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "已知$f(x)$是周期为5的连续函数，它在$x=0$的某个邻域内满足关系式：$f(1+\\sin x)-3f(1-\\sin x)= 8x+o(x)$，且$f(x)$在$x=1$处可导，求曲线$y=f(x)$在点$(6,f(6))$处的切线方程。",
+    "ans": "$2x-y-12=0$"
+  },
+  {
+    "id": 48,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "设$f(x)$是以3为周期的可导函数，且是偶函数，$f'(-2)=-1$，求$\\lim\\limits_{h\\to 0}\\dfrac{h}{f(5-2\\sin h)-f(5)}$。",
+    "ans": "$-\\dfrac{1}{2}$"
+  },
+  {
+    "id": 49,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "设$f(x)$在$x=0$处可导且$f(0)=1$，$f'(0)=3$，则数列极限$I=\\lim\\limits_{n\\to\\infty}\\left(f\\left(\\dfrac{1}{n}\\right)\\right)^{\\frac{\\frac{1}{n}}{1-\\cos\\frac{1}{n}}}$。",
+    "ans": "$e^6$"
+  },
+  {
+    "id": 50,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "求$f(x)=x^2\\ln(1+x)$在$x=0$处的$n$阶导数（$n>2$）。",
+    "ans": "$\\dfrac{(-1)^{n+1}n!}{n-2}$"
+  },
+  {
+    "id": 51,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "已知$f(x)=\\dfrac{x}{x^2-5x+6}$，求$f^{(n)}(x)$。",
+    "ans": "$\\dfrac{3(-1)^nn!}{(x-3)^{n+1}}-\\dfrac{2(-1)^nn!}{(x-2)^{n+1}}$"
+  },
+  {
+    "id": 52,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "已知$f(x)=e^x\\sin x$，求$f^{(n)}(x)$。",
+    "ans": "$(\\sqrt{2})^ne^x\\sin\\left(x+n\\cdot\\dfrac{\\pi}{4}\\right)$"
+  },
+  {
+    "id": 53,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "已知$f(x)=x^2(x+1)^2(x+2)^2\\cdots(x+n)^2$，求$f''(0)$。",
+    "ans": "$2(n!)^2$"
+  },
+  {
+    "id": 54,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "已知$y=x+e^x$，求其反函数的二阶导数。",
+    "ans": "$-\\dfrac{e^x}{(1+e^x)^3}$"
+  },
+  {
+    "id": 55,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "已知$\\dfrac{\\textrm{d}x}{\\textrm{d}y}=\\dfrac{1}{y'}$，求$\\dfrac{\\textrm{d}^2x}{\\textrm{d}y^2}$和$\\dfrac{\\textrm{d}^3x}{\\textrm{d}y^3}$。",
+    "ans": "$\\dfrac{\\textrm{d}^2x}{\\textrm{d}y^2}=-\\dfrac{y''}{(y')^3}$；$\\dfrac{\\textrm{d}^3x}{\\textrm{d}y^3}=\\dfrac{3(y'')^2-y'y'''}{(y')^5}$"
+  },
+  {
+    "id": 56,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "落在平静水面上的石头，产生同心波纹。若最外一圈波半径的增大速率总是6m/s，问在2s末扰动水面面积增大的速率为多少？",
+    "ans": "$144\\pi$"
+  },
+  {
+    "id": 57,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "已知$y=y(x)$由参数方程$\\left\\{\\begin{array}{lcl} x=\\dfrac{1}{2}\\ln(1+t^2) \\\\ y=\\arctan t \\end{array} \\right.$确定，求其一阶导数与二阶导数。",
+    "ans": "$\\dfrac{\\textrm{d}y}{\\textrm{d}x}=\\dfrac{1}{t}$，$\\dfrac{\\textrm{d}^2y}{\\textrm{d}x^2}=-\\dfrac{1+t^2}{t^3}$"
+  },
+  {
+    "id": 58,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "已知$y=f(x)$的反函数为$x=\\varphi(y)$，且$f(x)=\\int_1^{2x}e^{t^2}\\,\\textrm{d}t+1$，求$\\varphi''(1)$。",
+    "ans": "$-\\dfrac{1}{e^2}$"
+  },
+  {
+    "id": 59,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "证明当$x>0$时$\\ln\\left(1+\\dfrac{1}{x}\\right)<\\dfrac{1}{\\sqrt{x(x+1)}}$。",
+    "ans": "原不等式得证"
+  },
+  {
+    "id": 60,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "设$0<a<b$，证明$\\ln\\dfrac{b}{a}>2\\dfrac{b-a}{a+b}$。",
+    "ans": "原不等式得证"
+  },
+  {
+    "id": 61,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "已知动点$P$在曲线$y=x^3$上运动，记坐标原点与点$P$之间的距离为$l$。若点$P$的横坐标对事间的变化率为常数$v_0$，则当$P$运动到点$(1,1)$时，求$l$对时间的变化率。",
+    "ans": "$2\\sqrt{2}v_0$"
+  },
+  {
+    "id": 62,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "求$y=\\sin x$在$x=\\dfrac{\\pi}{4}$对应的曲率",
+    "ans": "$\\dfrac{2\\sqrt{3}}{9}$"
+  },
+  {
+    "id": 63,
+    "c": "高数-求导",
+    "t": "计算题",
+    "q": "求$y=x^2-4x+11$曲率最大值所在的点。",
+    "ans": "$(2,7)$"
+  },
+  {
+    "id": 64,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "汽车以20m/s的速度行驶，刹车后匀减速行驶了50m停止，求刹车加速度。",
+    "ans": "-4\\text{m/s}^2"
+  },
+  {
+    "id": 65,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{\\textrm{d}x}{x\\ln x\\ln\\ln x}}$。",
+    "ans": "\\ln\\vert\\ln\\ln x\\vert+C"
+  },
+  {
+    "id": 66,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{10^{2\\arccos x}}{\\sqrt{1-x^2}}\\,\\textrm{d}x}$。",
+    "ans": "-\\dfrac{10^{2\\arccos x}}{2\\ln10}+C"
+  },
+  {
+    "id": 67,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\sin2x\\cos3x\\,\\textrm{d}x}$。",
+    "ans": "-\\dfrac{1}{10}\\cos5x+\\dfrac{1}{2}\\cos x+C"
+  },
+  {
+    "id": 68,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\int\\sin x\\sin2x\\sin3x\\,\\textrm{d}x$。",
+    "ans": "-\\dfrac{1}{16}\\cos4x-\\dfrac{1}{8}\\cos2x-\\dfrac{1}{12}\\sin^23x+C"
+  },
+  {
+    "id": 69,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "$\\displaystyle{\\int\\tan^3x\\sec x\\,\\textrm{d}x}$。",
+    "ans": "\\dfrac{1}{3}\\sec^3x-\\sec x+C"
+  },
+  {
+    "id": 70,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{\\textrm{d}x}{(2+\\cos x)\\sin x}}$。",
+    "ans": "\\dfrac{1}{6}\\ln(1-\\cos x)-\\dfrac{1}{2}\\ln(1+\\cos x)+\\dfrac{1}{3}\\ln(2+\\cos x)+C"
+  },
+  {
+    "id": 71,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{\\sqrt{1+\\cos x}}{\\sin x}\\textrm{d}x}$。",
+    "ans": "\\sqrt{2}\\ln\\left(\\left\\vert\\csc\\dfrac{x}{2}\\right\\vert-\\left\\vert\\cot\\dfrac{x}{2}\\right\\vert\\right)+C"
+  },
+  {
+    "id": 72,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\int(\\arcsin x)^2\\,\\textrm{d}x$。",
+    "ans": "(\\arcsin x)^2x+2\\arcsin x\\sqrt{1-x^2}-2x+C"
+  },
+  {
+    "id": 73,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{\\textrm{d}x}{x^2\\sqrt{x^2-1}}}$。",
+    "ans": "\\dfrac{\\sqrt{x^2-1}}{x}+C"
+  },
+  {
+    "id": 74,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{\\textrm{d}x}{1+\\sqrt[3]{x+1}}}$。",
+    "ans": "\\dfrac{3}{2}\\sqrt[3]{(x+1)^2}-3\\sqrt[3]{x+1}+3\\ln\\vert1+\\sqrt[3]{x+1}\\vert+C"
+  },
+  {
+    "id": 75,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\sqrt{\\dfrac{1-x}{1+x}}\\dfrac{\\textrm{d}x}{x}}$。",
+    "ans": "2\\arctan\\sqrt{\\dfrac{1-x}{1+x}}+\\ln\\left\\vert\\dfrac{\\sqrt{1+x}-\\sqrt{1-x}}{\\sqrt{1+x}+\\sqrt{1-x}}\\right\\vert+C"
+  },
+  {
+    "id": 76,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{\\textrm{d}x}{\\sqrt[3]{(x+1)^2(x-1)^4}}}$。",
+    "ans": "-\\dfrac{3}{2}\\sqrt[3]{\\dfrac{x+1}{x-1}}+C"
+  },
+  {
+    "id": 77,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\sqrt{\\dfrac{a+x}{a-x}}\\textrm{d}x}$。",
+    "ans": "-\\sqrt{a^2-x^2}+2a\\arctan\\sqrt{\\dfrac{a+x}{a-x}}+C"
+  },
+  {
+    "id": 78,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{xe^x}{\\sqrt{1+e^x}}\\textrm{d}x}$。",
+    "ans": "2x\\sqrt{1+e^x}-4\\sqrt{1+e^x}-2\\ln\\dfrac{\\sqrt{1+e^x}-1}{\\sqrt{1+e^x}+1}+C"
+  },
+  {
+    "id": 79,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{\\textrm{d}x}{3+\\cos x}}$。",
+    "ans": "\\dfrac{1}{\\sqrt{2}}\\arctan\\dfrac{\\tan\\dfrac{x}{2}}{\\sqrt{2}}+C"
+  },
+  {
+    "id": 80,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{\\textrm{d}x}{1+\\sqrt{1-x^2}}}$。",
+    "ans": "\\arcsin x-\\dfrac{x}{1+\\sqrt{1-x^2}}+C"
+  },
+  {
+    "id": 81,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{x^3+1}{(x^2+1)^2}\\textrm{d}x}$。",
+    "ans": "\\dfrac{1+x}{2(1+x^2)}+\\dfrac{1}{2}\\ln(1+x^2)+\\dfrac{1}{2}\\textrm{arctan}\\,x+C"
+  },
+  {
+    "id": 82,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{\\sqrt{x^2-9}}{x}\\textrm{d}x}$。",
+    "ans": "\\sqrt{x^2-9}-3\\arccos\\dfrac{3}{\\vert x\\vert}+C"
+  },
+  {
+    "id": 83,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{\\textrm{d}x}{x+\\sqrt{1-x^2}}}$。",
+    "ans": "\\dfrac{1}{2}(\\arcsin x+\\ln\\vert x+\\sqrt{1-x^2}\\vert)+C"
+  },
+  {
+    "id": 84,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\int x^2\\arctan x\\,\\textrm{d}x$。",
+    "ans": "\\dfrac{1}{3}x^3\\arctan x-\\dfrac{1}{6}x^2+\\dfrac{1}{6}\\ln(1+x^2)+C"
+  },
+  {
+    "id": 85,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\int x\\tan^2x\\,\\textrm{d}x$。",
+    "ans": "x\\tan x+\\ln\\vert\\cos x\\vert-\\dfrac{x^2}{2}+C"
+  },
+  {
+    "id": 86,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\int e^x\\sin^2x\\,\\textrm{d}x$。",
+    "ans": "e^x\\left(\\dfrac{1}{2}-\\dfrac{1}{5}\\sin2x-\\dfrac{1}{10}\\cos2x\\right)+C"
+  },
+  {
+    "id": 87,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\int(x^3+2x+6)e^{2x}\\,\\textrm{d}x$。",
+    "ans": "\\left(\\dfrac{1}{2}x^3-\\dfrac{3}{4}x^2+\\dfrac{7}{4}x+\\dfrac{17}{8}\\right)e^{2x}+C"
+  },
+  {
+    "id": 88,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\int x^2\\ln x\\,\\textrm{d}x$。",
+    "ans": "\\dfrac{1}{3}x^3\\ln x-\\dfrac{1}{9}x^3+C"
+  },
+  {
+    "id": 89,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\int e^{\\sqrt[3]{x}}\\,\\textrm{d}x$。",
+    "ans": "3e^{\\sqrt[3]{x}}(x^{\\frac{2}{3}}-2x^{\\frac{1}{3}}+2)+C"
+  },
+  {
+    "id": 90,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\int e^{\\sqrt{3x+9}}\\,\\textrm{d}x$。",
+    "ans": "\\dfrac{2}{3}e^{\\sqrt{3x+9}}(\\sqrt{3x+9}-1)+C"
+  },
+  {
+    "id": 91,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "$\\displaystyle{\\int\\dfrac{x^3}{x^2+9}\\,\\textrm{d}x}$。",
+    "ans": "\\dfrac{x^2}{2}-\\dfrac{9}{2}\\ln(9+x^2)+C"
+  },
+  {
+    "id": 92,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{x^2+1}{(x+1)^2(x-1)}\\textrm{d}x}$。",
+    "ans": "\\dfrac{1}{2}\\ln\\vert x^2-1\\vert+\\dfrac{1}{x+1}+C"
+  },
+  {
+    "id": 93,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{x-1}{x^2+2x+3}\\textrm{d}x}$。",
+    "ans": "\\dfrac{1}{2}\\ln(x^2+2x+3)-\\sqrt{2}\\arctan\\dfrac{x+1}{\\sqrt{2}}+C"
+  },
+  {
+    "id": 94,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{x^5+x^4-8}{x^3-x}\\textrm{d}x}$。",
+    "ans": "\\dfrac{x^3}{3}+\\dfrac{x^2}{2}+x+8\\ln\\vert x\\vert-4\\ln\\vert x+1\\vert-3\\ln\\vert x-1\\vert+C"
+  },
+  {
+    "id": 95,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int\\dfrac{-x^2-2}{(x^2+x+1)^2}\\textrm{d}x}$。",
+    "ans": "-\\dfrac{4x+3}{2(x^2+x+1)}-\\dfrac{6}{\\sqrt{3}}\\arctan\\dfrac{2x+1}{\\sqrt{3}}+C"
+  },
+  {
+    "id": 96,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "已知$\\int f'(x^3)\\,\\textrm{d}x=x^3+C$，求$f(x)$表达式。",
+    "ans": "\\dfrac{9}{5}x^\\frac{5}{3}+C"
+  },
+  {
+    "id": 97,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int_0^2\\dfrac{x\\,\\textrm{d}x}{(x^2-2x+2)^2}}$。",
+    "ans": "\\dfrac{\\pi}{4}+\\dfrac{1}{2}"
+  },
+  {
+    "id": 98,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\int_0^\\frac{\\pi}{2}e^{2x}\\cos x\\,\\textrm{d}x$。",
+    "ans": "\\dfrac{1}{5}(e^\\pi-2)"
+  },
+  {
+    "id": 99,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "计算$\\int_0^1\\sqrt{2x-x^2}\\,\\textrm{d}x$。",
+    "ans": "\\dfrac{1}{4}\\pi"
+  },
+  {
+    "id": 100,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{n\\to\\infty}\\left(\\dfrac{1}{n+1}+\\dfrac{1}{n+2}\\cdots+\\dfrac{1}{n+n}\\right)$。",
+    "ans": "\\ln2"
+  },
+  {
+    "id": 101,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\lim\\limits_{n\\to\\infty}\\left(\\dfrac{n+1}{n^2+1}+\\dfrac{n+2}{n^2+4}+\\cdots+\\dfrac{n+n}{n^2+n^2}\\right)$。",
+    "ans": "\\dfrac{\\pi}{4}+\\dfrac{1}{2}\\ln2"
+  },
+  {
+    "id": 102,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int_0^\\frac{\\pi}{2}\\dfrac{\\sin x}{\\sin x+\\cos x}\\textrm{d}x}$。",
+    "ans": "\\dfrac{\\pi}{4}"
+  },
+  {
+    "id": 103,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int_0^\\pi}\\dfrac{x\\sin x}{1+\\cos^2x}\\textrm{d}x$。",
+    "ans": "\\dfrac{1}{4}\\pi^2"
+  },
+  {
+    "id": 104,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "设$f(x)=x^2-x\\int_0^2f(x)\\,\\textrm{d}x+2\\int_0^1f(x)\\,\\textrm{d}x$，求$f(x)$。",
+    "ans": "x^2-\\dfrac{4}{3}x+\\dfrac{2}{3}"
+  },
+  {
+    "id": 105,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "$f(x)$为连续函数，$\\int_0^\\frac{\\pi}{2}f(x\\cos x)\\cos x\\,\\textrm{d}x=A$，求$\\int_0^\\frac{\\pi}{2}f(x\\cos x)x\\sin x\\,\\textrm{d}x$。",
+    "ans": "A"
+  },
+  {
+    "id": 106,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "判断$\\displaystyle{\\int_0^\\frac{\\pi}{4}\\dfrac{\\tan x}{x}\\textrm{d}x<1}$。",
+    "ans": "<1\\text{成立}"
+  },
+  {
+    "id": 107,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "设函数$f(x)$在$[0,3]$上连续，在$(0,3)$内有二阶导数，且$2f(0)=\\int_0^2f(x)\\,\\textrm{d}x=f(2)+f(3)$。",
+    "ans": "\\text{存在}\\eta\\in(0,2),\\xi\\in(0,3)\\text{满足条件}"
+  },
+  {
+    "id": 108,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\dfrac{\\textrm{d}}{\\textrm{d}x}[\\int_0^xtf(x^2-t^2)\\,\\textrm{d}t]$。",
+    "ans": "xf(x^2)"
+  },
+  {
+    "id": 109,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$f(x)=\\int_x^{x+2\\pi}e^{\\sin t}\\sin t\\,\\textrm{d}t$是否为常量，并判断其正负性。",
+    "ans": "\\text{常量，}\\geqslant0"
+  },
+  {
+    "id": 110,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "若$f(x)$连续，$f(0)=0$，$f'(0)=\\pi$，求$\\lim\\limits_{x\\to0}\\dfrac{\\int_0^xf(t)\\,\\textrm{d}t}{x^2}$。",
+    "ans": "\\dfrac{\\pi}{2}"
+  },
+  {
+    "id": 111,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "若$f(x)$连续，$F(x)=\\int_0^x(x-t)f(t)\\,\\textrm{d}t$，求$F''(x)$。",
+    "ans": "f(x)"
+  },
+  {
+    "id": 112,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "设$f(x)$是定义于$x\\geqslant1$的正值连续函数，则求其相关函数$F(x)=\\displaystyle{\\int_1^x\\left[\\left(\\dfrac{2}{x}+\\ln x\\right)-\\left(\\dfrac{2}{t}+\\ln t\\right)\\right]f(t)\\,\\textrm{d}t}$（$x\\geqslant1$）的极小值点。",
+    "ans": "2"
+  },
+  {
+    "id": 113,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "设$f(x)=\\left\\{\\begin{array}{ll}\n    x^2, & x\\in[0,1) \\\\\n    x, & x\\in[1,2]\n\\end{array}\\right.$，求$\\varPhi(x)=\\int_0^xf(t)\\,\\textrm{d}t$在$[0,2]$上的表达式，并讨论$\\varPhi(x)$在$(0,2)$内的连续性。",
+    "ans": "\\varPhi(x)\\text{在}(0,2)\\text{上连续}"
+  },
+  {
+    "id": 114,
+    "c": "高数-积分",
+    "t": "选择题",
+    "q": "当$x\\to0^+$时，哪个无穷小量阶数最高()。\n\n$A.\\int_0^x(e^{t^2}-1)\\,\\textrm{d}t$\n\n$B.\\int_0^x\\ln(1+\\sqrt{t^3})\\,\\textrm{d}t$\n\n$C.\\int_0^{\\sin x}\\sin t^2\\,\\textrm{d}t$\n\n$D.\\int_0^{1-\\cos x}\\sqrt{\\sin^3t}\\,\\textrm{d}t$",
+    "ans": "D"
+  },
+  {
+    "id": 115,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int_0^{+\\infty}\\dfrac{\\textrm{d}x}{(1+x)(1+x^2)}}$。",
+    "ans": "\\dfrac{\\pi}{4}"
+  },
+  {
+    "id": 116,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求$\\displaystyle{\\int_0^{+\\infty}\\dfrac{xe^{-x}}{(1+e^{-x})^2}\\textrm{d}x}$。",
+    "ans": "\\ln2"
+  },
+  {
+    "id": 117,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "已知$\\displaystyle{\\int_1^{+\\infty}\\left[\\dfrac{2x^2+bx+a}{x(2x+a)}-1\\right]}$，求参数。",
+    "ans": "a=b=2(e-1)"
+  },
+  {
+    "id": 118,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "利用递推公式计算反常积分$I_n=\\int_0^{+\\infty}x^ne^{-x}\\,\\textrm{d}x$（$n\\in N$）。",
+    "ans": "n!"
+  },
+  {
+    "id": 119,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "判断$\\displaystyle{\\int_0^{+\\infty}\\dfrac{1}{\\sqrt{x+x^3}}}$的敛散性。",
+    "ans": "\\text{收敛}"
+  },
+  {
+    "id": 120,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "判断$\\displaystyle{\\int_1^{+\\infty}\\dfrac{1}{x\\sqrt{x^2-1}}\\textrm{d}x}$的敛散性。",
+    "ans": "\\text{收敛}"
+  },
+  {
+    "id": 121,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "判断$\\displaystyle{\\int_{-\\infty}^{+\\infty}\\dfrac{1}{x^2}e^{\\frac{1}{x}}\\textrm{d}x}$的敛散性。",
+    "ans": "\\text{发散}"
+  },
+  {
+    "id": 122,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "判断$\\displaystyle{\\int_0^{+\\infty}\\dfrac{\\ln(1+x)}{x^{\\frac{3}{2}}}\\textrm{d}x}$的敛散性。",
+    "ans": "\\text{收敛}"
+  },
+  {
+    "id": 123,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "判断$\\displaystyle{\\int_0^{+\\infty}\\dfrac{\\sqrt{\\ln x}}{x\\sqrt{x}-1}\\textrm{d}x}$的敛散性。",
+    "ans": "\\text{收敛}"
+  },
+  {
+    "id": 124,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求曲线$y^2=x$与$y=x^2$所围成面积。",
+    "ans": "\\dfrac{1}{3}"
+  },
+  {
+    "id": 125,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求曲线$y^2=2x$与$y=x-4$围成面积。",
+    "ans": "\\displaystyle{\\int_{-2}^4\\left[(y+4)-\\dfrac{y^2}{2}\\right]\\textrm{d}y}"
+  },
+  {
+    "id": 126,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求摆线一拱$\\left\\{\\begin{array}{l}\n    x=a(t-\\sin t) \\\\\n    y=a(1-\\cos t)\n\\end{array}\n\\right.$$(0\\leqslant t\\leqslant 2\\pi)$与$x$轴所围成的面积。",
+    "ans": "3a^2\\pi"
+  },
+  {
+    "id": 127,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求心形线$\\rho=a(1+\\cos\\theta)(a>0)$所围成面积。",
+    "ans": "\\dfrac{3}{2}a^2\\pi"
+  },
+  {
+    "id": 128,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "计算由椭圆$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$所围成的图形绕$x$轴旋转一周而成的体积。",
+    "ans": "\\dfrac{4\\pi ab^2}{3}"
+  },
+  {
+    "id": 129,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "计算摆线$\\left\\{\\begin{array}{l}\n    x=a(t-\\sin t) \\\\\n    y=a(1-\\cos t)\n\\end{array}\n\\right.$$(0\\leqslant t\\leqslant 2\\pi)$与$x$轴，$y$轴所旋转得到的体积。",
+    "ans": "6a^3\\pi^3"
+  },
+  {
+    "id": 130,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "计算由$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}+\\dfrac{z^2}{c^2}=1$所围成的椭球体的体积。",
+    "ans": "\\dfrac{4}{3}\\pi abc"
+  },
+  {
+    "id": 131,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "求函数$y=\\dfrac{x^2}{\\sqrt{1-x^2}}$在区间$\\left[\\dfrac{1}{2},\\dfrac{\\sqrt{3}}{2}\\right]$上的平均值。",
+    "ans": "\\dfrac{\\sqrt{3}+1}{12}\\pi"
+  },
+  {
+    "id": 132,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "设曲线$L$的方程为$y=\\dfrac{1}{4}x^2-\\dfrac{1}{2}\\ln x$，$1\\leqslant x\\leqslant e$，$D$是由曲线$L$，直线$x=1$，$x=e$及$x$轴围成的平面图形，求$D$的形心横坐标。",
+    "ans": "\\dfrac{3(e^2+1)(e^2-3)}{4(e^3-7)}"
+  },
+  {
+    "id": 133,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "有一个半径为$4m$的半球形水池蓄满了水，现在要将水全部抽取到距水池原水面$6m$高的水箱中，求需要做多少功。（水的密度为$1000kg/m^3$，重力加速度$g=9.8m/s^2$）",
+    "ans": "\\int_{-4}^0\\rho g\\pi(16-y^2)(6-y)\\,\\textrm{d}y"
+  },
+  {
+    "id": 134,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "设$f''(u)$在区间$[0,2]$上连续，$f(2)=a$，$f'(2)=b$，$\\int_0^2f(u)\\,\\textrm{d}u=c$，求$\\int_0^1x^2f''(2x)\\,\\textrm{d}x$。",
+    "ans": "-\\dfrac{a}{2}+\\dfrac{b}{2}+\\dfrac{c}{4}"
+  },
+  {
+    "id": 135,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "设$f(x)$、$g(x)$在$[a,b]$上连续且$g(x)$不变号，证明至少存在一点$\\xi\\in[a,b]$使得$\\int_a^bf(x)g(x)\\,\\textrm{d}x=f(\\xi)\\int_a^bg(x)\\,\\textrm{d}x$。（推广中值定理）\n\n若$g(x)\\equiv1$，则结论就是$\\int_a^bf(x)\\,\\textrm{d}x=f(\\xi)(b-a)$积分中值定理。",
+    "ans": "\\text{存在}\\xi\\in[a,b]\\text{使得}\\int_a^bf(x)g(x)\\textrm{d}x=f(\\xi)\\int_a^bg(x)\\textrm{d}x"
+  },
+  {
+    "id": 136,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "设$f(x)$在$[a,b]$上连续，且$f(x)>0$，证明$\\displaystyle{\\int_a^bf(x)\\,\\textrm{d}x\\int_a^b\\dfrac{1}{f(x)}\\textrm{d}x}\\geqslant(b-a)^2$。",
+    "ans": "\\displaystyle{\\int_a^bf(x)\\textrm{d}x\\int_a^b\\dfrac{1}{f(x)}\\textrm{d}x}\\geqslant(b-a)^2"
+  },
+  {
+    "id": 137,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "设$f(x)$在$[0,1]$上连续递减，证明$0<\\lambda<1$时$\\int_0^\\lambda f(x)\\,\\textrm{d}x\\geqslant\\lambda\\int_0^1f(x)\\,\\textrm{d}x$。",
+    "ans": "\\int_0^\\lambda f(x)\\textrm{d}x\\geqslant\\lambda\\int_0^1f(x)\\textrm{d}x"
+  },
+  {
+    "id": 138,
+    "c": "高数-积分",
+    "t": "计算题",
+    "q": "设$f(x)$在$[0,1]$上具有一阶连续导数，且$f(0)=f(1)=0$，",
+    "ans": "\\left\\vert\\int_0^1f(x)\\textrm{d}x\\right\\vert\\leqslant\\dfrac{1}{4}\\max\\limits_{x\\in[0,1]}\\{\\vert f'(x)\\vert\\}"
+  },
+  {
+    "id": 139,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "$f(x)=\\lim\\limits_{n\\to\\infty}\\dfrac{x+x^2e^{nx}}{1+e^{nx}}$，求函数连续区间。",
+    "ans": "$f(x)$在$R$上连续。"
+  },
+  {
+    "id": 140,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "$f(x)=\\left\\{\\begin{array}{lcl} 6, & & x\\leqslant 0 \\\\ \\dfrac{e^{ax^3}-1}{x-\\arcsin x}, & & x>0 \\end{array} \\right.$，$g(x)=\\left\\{\\begin{array}{lcl} \\dfrac{3\\sin(x-1)}{x-1}, & & x<1 \\\\ e^{bx}+1, & & x\\geqslant 1 \\end{array} \\right.$，\\smallskip \\\\ 若$f(x)+g(x)$在$R$上连续，则求$a,b$。",
+    "ans": "$a=-1,b=\\ln 2$"
+  },
+  {
+    "id": 141,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "设$f(x)=\\lim\\limits_{n\\to\\infty}\\dfrac{1+x}{1+x^{2n}}$，求其间断点并分析其类型。",
+    "ans": "$x=1$为跳跃间断点"
+  },
+  {
+    "id": 142,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "$f(x)=\\dfrac{e^x-b}{(x-a)(x-b)}$有无穷间断点$x=e$，可去间断点$x=1$，求$ab$的值。",
+    "ans": "$a=1,b=e$"
+  },
+  {
+    "id": 143,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "$f(x)$、$g(x)$在$[a,b]$上连续，且$g(x)>0$，证明第二积分中值定理：存在一点$\\xi\\in[a,b]$，使得$\\int_a^bf(x)g(x)\\,\\textrm{d}=f(\\xi)\\int_a^bg(x)\\,\\textrm{d}x$。",
+    "ans": "得证"
+  },
+  {
+    "id": 144,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "已知函数$f(x)$在$[0,1]$上连续，且$f(0)=0$，$f(1)=1$，证明$\\exists\\xi\\in(0,1)$使得$f(\\xi)=1-\\xi$。",
+    "ans": "得证"
+  },
+  {
+    "id": 145,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "设$f(x)$、$g(x)$在$[a,b]$上连续，证明$\\exists\\xi\\in(a,b)$，使得$g(\\xi)\\int_a^\\xi f(x)\\,\\textrm{d}x=f(\\xi)\\int_\\xi^b g(x)\\,\\textrm{d}x$。",
+    "ans": "得证"
+  },
+  {
+    "id": 146,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "设$f(x)$在$[a,b]$上连续，在$(a,b)$内可导，$f(a)=b$，$f(b)=a$，$ab$同号，证明$\\exists\\xi\\in(a,b)$使得$f'(\\xi)=\\dfrac{-f(\\xi)}{\\xi}$。",
+    "ans": "得证"
+  },
+  {
+    "id": 147,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "设函数$f(x)$、$g(x)$在$[a,b]$上二阶可导，且$g''(x)\\neq0$，$f(a)=f(b)=g(a)=g(b)=0$，证明：(1)在$(a,b)$内$g(x)\\neq0$。(2)在$(a,b)$内至少有一点$\\xi$，使得$\\dfrac{f(\\xi)}{g(\\xi)}=\\dfrac{f''(\\xi)}{g''(x)}$。",
+    "ans": "得证"
+  },
+  {
+    "id": 148,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "设$f(x)$在$[0,3]$上连续，$(0,3)$上可导，且$f(0)+f(1)+f(2)=3$，$f(3)=1$，证明存在$\\xi\\in(0,3)$，使得$f'(\\xi)=0$。",
+    "ans": "得证"
+  },
+  {
+    "id": 149,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "$f(x)$在$[0,2]$上连续，在$(0,2)$内二阶可导，$f(0)=f(1)$，$f(2)=2\\int_1^{\\frac{3}{2}}f(x)\\,\\textrm{d}x$，证明$\\exists\\xi\\in(0,2)$使得$f''(\\xi)=0$。",
+    "ans": "得证"
+  },
+  {
+    "id": 150,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "证明多项式$f(x)=x^3-3x+a$在$[0,1]$上不可能有两个零点。",
+    "ans": "得证"
+  },
+  {
+    "id": 151,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "设$a_0+\\dfrac{a_1}{2}+\\cdots+\\dfrac{a_n}{n+1}=0$，证明多项式$f(x)=a_0+a_1x+\\cdots+a_nx^n$在$(0,1)$中至少有一个零点。",
+    "ans": "得证"
+  },
+  {
+    "id": 152,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "设$f(x)$在闭区间$[0,c]$上连续，其导数$f'(x)$在开区间$(0,c)$内存在且单调减少，又$f(0)=0$，证明$f(a+b)\\leqslant f(a)+f(b)$，$0\\leqslant a\\leqslant b\\leqslant a+b\\leqslant c$。",
+    "ans": "得证"
+  },
+  {
+    "id": 153,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "设$f(x)$在$[0,1]$上连续且可导，证明存在一点$\\xi\\in(0,1)$，使得$f(1)=3\\xi^2f(\\xi)+\\xi^3f'(\\epsilon)$。",
+    "ans": "得证"
+  },
+  {
+    "id": 154,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "设$a>b>0$，证明：$\\dfrac{a-b}{a}<\\ln\\dfrac{a}{b}<\\dfrac{a-b}{b}$。",
+    "ans": "得证"
+  },
+  {
+    "id": 155,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "设函数$f(x)$在$[0,1]$上连续，在$(0,1)$内可导，且$f(0)=0$，$f(1)=1$，证明存在不同的$\\xi_1$、$\\xi_2$，使得$\\dfrac{1}{f'(\\xi_1)}+\\dfrac{1}{f'(\\xi_2)}=2$。",
+    "ans": "得证"
+  },
+  {
+    "id": 156,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "当$x>1$时，证明$e^x>ex$。",
+    "ans": "得证"
+  },
+  {
+    "id": 157,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "证明$\\arctan e^x+\\arctan e^{-x}=\\dfrac{\\pi}{2}$。",
+    "ans": "得证"
+  },
+  {
+    "id": 158,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "设$0<a<b$，函数$f(x)$在$[a,b]$上连续，在$(a,b)$内可导，证明存在一点$\\xi\\in(a,b)$使得$f(b)-f(a)=\\xi f'(\\xi)\\ln\\dfrac{b}{a}$。",
+    "ans": "得证"
+  },
+  {
+    "id": 159,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "$f(x)$在$[a,b]$上二阶可导，$f'(a)=f'(b)=0$，证明$\\exists\\xi\\in(a,b)$，使得$\\vert f''(\\xi)\\vert\\geqslant 4\\dfrac{\\vert f(b)-f(a)\\vert}{(b-a)^2}$。",
+    "ans": "得证"
+  },
+  {
+    "id": 160,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "$f(x)$在$[a,b]$上连续，$(a,b)$内可导，且$f(a)=f(b)=1$，证明存在$\\xi,\\eta\\in(a,b)$使得$e^{\\eta-\\xi}[f(\\eta)+f'(\\eta)]=1$。",
+    "ans": "得证"
+  },
+  {
+    "id": 161,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "$f(x)$在$[a,b]$上连续，$(a,b)$内可导，且$f'(x)\\neq0$，证明存在$\\xi,\\eta\\in(a,b)$使得$\\dfrac{f'(\\xi)}{f'(\\eta)}=\\dfrac{e^b-e^a}{b-a}e^{-\\eta}$。",
+    "ans": "得证"
+  },
+  {
+    "id": 162,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求$y=x+\\vert\\sin 2x\\vert$的单调区间。",
+    "ans": "函数在$\\left[\\dfrac{k\\pi}{2},\\dfrac{k\\pi}{2}+\\dfrac{\\pi}{3}\\right]$时单调增加，在$\\left[\\dfrac{k\\pi}{2}+\\dfrac{\\pi}{3},\\dfrac{k\\pi}{2}+\\dfrac{\\pi}{2}\\right]$上单调减少（$k=0,\\pm 1,\\pm2,\\cdots$）。"
+  },
+  {
+    "id": 163,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "决定曲线$y=ax^3+bx^2+cx+d$中参数，使得$x=-2$处曲线有水平切线，$(1,-10)$为拐点，且点$(-2,44)$在曲线上。",
+    "ans": "$a=1$，$b=-3$，$c=-24$，$d=16$"
+  },
+  {
+    "id": 164,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "$f(x)=\\ln\\vert(x-1)(x-2)\\cdots(x-n)\\vert$，则求$f'(x)=0$根的个数。",
+    "ans": "$n-1$个根"
+  },
+  {
+    "id": 165,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "证明方程$2^x-x^2=1$有且仅有3个实根。",
+    "ans": "得证"
+  },
+  {
+    "id": 166,
+    "c": "高数-极限",
+    "t": "选择题",
+    "q": "若$3a^2-5b<0$，则方程$x^5+2ax^3+3bx+4c=0$()。$A.\\text{无实根}$\\qquad$B.\\text{有唯一实根}$\\qquad$C.\\text{有三个不同实根}$\\qquad$D.\\text{有五个不同实根}$",
+    "ans": "B"
+  },
+  {
+    "id": 167,
+    "c": "高数-极限",
+    "t": "选择题",
+    "q": "设常数$k>0$，函数$f(x)=\\ln x-\\dfrac{x}{e}+k$在$(0,+\\infty)$内的零点个数为()。$A.3$\\qquad$B.2$\\qquad$C.1$\\qquad$D.0$",
+    "ans": "B"
+  },
+  {
+    "id": 168,
+    "c": "高数-极限",
+    "t": "计算题",
+    "q": "求方程$k\\arctan x-x=0$的不同实根的个数，其中$k$为参数。",
+    "ans": "当$k\\leqslant 1$时有1个根，当$k>1$时有3个根"
+  }
+]
